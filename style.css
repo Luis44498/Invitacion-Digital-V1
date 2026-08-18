@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #4a4a4a;
+  background-color: #faf6f0;
+  text-align: center;
+}
+
+/* Hero / Portada */
+.hero {
+  background: url('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1000&auto=format&fit=crop') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(255, 255, 255, 0.75);
+  padding: 40px 20px;
+  border-radius: 12px;
+  max-width: 90%;
+  width: 400px;
+}
+
+.title {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3.5rem;
+  color: #b8860b;
+  margin: 10px 0;
+}
+
+.subtitle {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 1.2rem;
+  color: #777;
+}
+
+.date {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* Secciones generales */
+.section {
+  padding: 50px 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Contador */
+.countdown-container h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.5rem;
+  color: #b8860b;
+  margin-bottom: 20px;
+}
+
+#countdown {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.time-box {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  min-width: 70px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.time-box span {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #b8860b;
+  display: block;
+}
+
+/* Tarjetas de detalles */
+.card {
+  background: #fff;
+  padding: 25px;
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+  color: #b8860b;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #b8860b;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.btn-whatsapp {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: #25d366;
+  color: white;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
+}
+
+footer {
+  padding: 20px;
+  background-color: #eae0d5;
+  font-family: 'Great Vibes', cursive;
+  font-size: 1.8rem;
+}
